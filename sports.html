@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sports</title>
+
+  <style>
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+    /* ===== NAVIGATION ===== */
+    .navbar {
+    background: #4b2e00;
+    padding: 15px;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 100px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 26px;
+    letter-spacing: 3px;
+}
+
+
+
+.navbar a:hover {
+    color: #f5deb3;
+}
+
+
+    /* ===== SPORTS SECTION (VERTICAL) ===== */
+    .sports-section {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 80px 0;
+  flex-wrap: wrap; /* responsive */
+}
+
+
+   .sport-card {
+  position: relative;
+  text-decoration: none;
+  color: #4b2e12;
+  animation: autoFloat 4s ease-in-out infinite;
+}
+
+
+    .sport-card img {
+  width: 320px;     /* sempit sikit */
+  height: 520px;    /* TINGGI / PANJANG */
+  object-fit: cover;
+  border-radius: 25px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: brightness(0.95);
+}
+
+
+
+.sport-card span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.75);
+  padding: 12px 26px;
+  border-radius: 25px;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 35px;
+  text-align: center;
+  line-height: 1.2;
+  min-width: 220px;
+  white-space: nowrap;
+}
+
+
+
+   .sport-card {
+  position: relative;
+  text-decoration: none;
+  color: #4b2e12;
+  animation: autoFloat 4s ease-in-out infinite;
+}
+.sport-card:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.sport-card:nth-child(2) {
+  animation-delay: 1s;
+}
+
+.sport-card:nth-child(3) {
+  animation-delay: 2s;
+}
+.sport-card:hover {
+  animation-play-state: paused;
+}
+
+.sport-card {
+  position: relative;
+  text-decoration: none;
+  color: #4b2e12;
+  animation: slideSide 5s ease-in-out infinite;
+}
+.sports-section {
+  flex: 1;
+}
+
+
+    /* ===== FOOTER ===== */
+   footer {
+    background: #4b2e00;
+    color: white;
+    display: flex;
+    justify-content: space-around; /* KEKAL POSISI TADI */
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+/* LINK FOOTER */
+.footer-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none; /* buang underline */
+}
+
+.footer-item:hover{
+    color: #f5deb3;
+}
+
+/* ICON */
+.footer-item img{
+    width: 55px;
+    height: 55px;
+    transition: transform 0.3s ease;
+}
+
+.footer-item img:hover{
+    transform: scale(1.15);
+}
+	  .footer-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none; /* buang underline */
+}
+
+.footer-item:hover{
+    color: #f5deb3;
+}
+
+	 body {
+    background:
+        linear-gradient(rgba(75,46,0,0.4), rgba(255,241,204,0.88)),
+        radial-gradient(#4b2e00 3px, transparent 4px),
+        url("bg-about.jpg");
+
+    background-size:
+        cover,
+        40px 40px,
+        cover;
+
+    background-position:
+        center,
+        top left,
+        center;
+
+    background-attachment: fixed;
+}
+@keyframes autoFloat {
+  0%   { transform: translateY(0) scale(1); }
+  50%  { transform: translateY(-15px) scale(1.03); }
+  100% { transform: translateY(0) scale(1); }
+}
+@keyframes slideSide {
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(-20px); }
+  50%  { transform: translateX(0); }
+  75%  { transform: translateX(20px); }
+  100% { transform: translateX(0); }
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+ <nav class="navbar">
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT ME</a></li>
+		<li><a href="sports.html">SPORT</a></li>
+    </ul>
+</nav>
+
+
+  <!-- SPORTS SECTION -->
+  <div class="sports-section">
+
+    <a href="hockey.html" class="sport-card">
+      <img src="img/syuhada hockey.jpeg" alt="Hockey">
+      <span>Hockey</span>
+    </a>
+
+    <a href="track.html" class="sport-card">
+      <img src="img/syuhada olahraga 1.jpeg" alt="Track and Field">
+      <span>Track and Field</span>
+    </a>
+
+    <a href="rugby.html" class="sport-card">
+      <img src="img/syuhada rugby 1.jpeg" alt="Rugby">
+      <span>Rugby</span>
+    </a>
+
+  </div>
+
+  <!-- FOOTER -->
+<footer>
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/601137894592" target="_blank" class="footer-item">
+        <img src="img/call.png" alt="WhatsApp">
+        <span>011-37894592</span>
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a href="https://www.instagram.com/ainsyuo" target="_blank" class="footer-item">
+        <img src="img/instagram.png" alt="Instagram">
+        <span>@ainsyuo</span>
+    </a>
+
+    <!-- EMAIL -->
+    <a href="mailto:niksyuhada@icloud.com" class="footer-item">
+        <img src="img/email.png" alt="Email">
+        <span>niksyuhada@icloud.com</span>
+    </a>
+
+</footer>
+
+</body>
+</html>

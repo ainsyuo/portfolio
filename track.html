@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Sports - Hockey</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+body{
+    font-family: "Georgia", serif;
+    background:#f6f0e5;
+}
+
+/* ===== NAVIGATION ===== */
+.navbar {
+    background: #4b2e00;
+    padding: 15px;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 100px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 26px;
+    letter-spacing: 3px;
+}
+
+
+
+.navbar a:hover {
+    color: #f5deb3;
+}
+
+/* ===== HERO SECTION ===== */
+.hero{
+    position:relative;
+    width:100%;
+}
+
+.hero img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.hero h1{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#3b1f00;
+    font-size:150px;
+    font-family: "Bebas Neue", cursive;
+	z-index: 2;
+
+}
+	.hero h1{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#3b1f00;
+    font-size:150px;
+    font-family: "Bebas Neue", cursive;
+    z-index: 2;
+    text-align: center;   /* ⭐ CENTER TEXT */
+    width: 100%;          /* ⭐ SUPAYA BETUL-BETUL CENTER */
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(246, 240, 229, 0.6);
+}
+
+/* ===== DESCRIPTION ===== */
+.description{
+    padding:40px 80px;
+    text-align:center;
+    font-size:17px;
+    line-height:1.8;
+}
+
+/* ===== HIGHLIGHTS ===== */
+.highlights-title{
+    text-align:center;
+    font-size:45px;
+    font-family: "Bebas Neue", cursive;
+    color:#3b1f00;
+    margin-bottom:30px;
+}
+
+.highlights{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+    padding:0 80px 60px;
+}
+
+.highlights img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.highlight-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.highlight-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    transition: transform 0.4s ease;
+}
+
+/* TEXT ATAS GAMBAR */
+.highlight-text{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(75, 42, 5, 0.7);
+    color:white;
+    display:flex;
+    align-items:center;      /* center atas–bawah */
+    justify-content:center;  /* center kiri–kanan */
+    text-align: center;      /* ⭐ penting untuk ayat panjang */
+    padding: 20px;           /* ⭐ supaya text tak rapat tepi */
+    font-size:22px;
+    font-family: "Bebas Neue", cursive;
+    opacity:0;
+    transition: opacity 0.4s ease;
+}
+
+
+/* HOVER EFFECT */
+.highlight-card:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.highlight-card:hover img{
+    transform: scale(1.1);
+}
+
+.highlight-card:hover .highlight-text{
+    opacity:1;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #4b2e00;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+	.footer-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+}
+
+.footer-item img{
+    width: 55px;
+    height: 55px;
+    transition: transform 0.3s ease;
+}
+
+.footer-item img:hover{
+    transform: scale(1.15);
+}
+	.footer-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none; /* buang underline */
+}
+
+.footer-item:hover{
+    color: #f5deb3;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT ME</a></li>
+		<li><a href="sports.html">SPORT</a></li>
+    </ul>
+</nav>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+    <img src="img/team olahraga.jpeg" alt="Olahraga Team">
+    <h1>Track and Field</h1>
+</div>
+
+<!-- ===== TEXT ===== -->
+<div class="description">
+    Since primary school I have been very interested in athletics. I also always won in school sports tournaments by getting first place in school sport tournament and also getting first place in cross-country running. Not to forget, I was also chosen to represent the school with other athletic friends. I continued my skills in sports when I was in secondary school and represented the school when I was in form one until I finished school. My biggest victory when I was an athlete was winning the 400-meter hurdles twice in 2022 and 2023 and also winning the 4x400 meter with my team for MSSD. I am very grateful and proud of my achievements. Thank you to my coaches and fellow athletes and also other friends, as well as my parents, who always supported me and coached me.
+</div>
+
+<!-- ===== HIGHLIGHTS ===== -->
+<div class="highlights-title">Highlights</div>
+
+<div class="highlights">
+    <div class="highlight-card">
+        <img src="img/olahraga 1.jpeg">
+        <div class="highlight-text">Winning first place in the 4x400 meter relay with my team was my unforgettable epic moment</div>
+    </div>
+
+    <div class="highlight-card">
+        <img src="img/olahraga 2.jpeg">
+        <div class="highlight-text">My final year as a school athlete ended with two medals in the 400-meter hurdles and the 4x400-meter relay</div>
+    </div>
+
+    <div class="highlight-card">
+        <img src="img/olahraga 8.jpeg">
+        <div class="highlight-text">My fellow athletes and I represented our school in the cross-country competition and proudly brought home a medal</div>
+    </div>
+
+    <div class="highlight-card">
+        <img src="img/olahraga 4.jpeg">
+        <div class="highlight-text">Member of the SMKRS athletics team, competing in the form one for the first time</div>
+    </div>
+
+    <div class="highlight-card">
+        <img src="img/olahraga 5.jpeg">
+        <div class="highlight-text">A candid moment captured right after I fell during the 100-meter hurdles</div>
+    </div>
+
+    <div class="highlight-card">
+        <img src="img/olahraga 6.jpeg">
+        <div class="highlight-text">Achieved third place in the 400-meter hurdles in 2022</div>
+    </div>
+</div>
+<!-- ===== FOOTER ===== -->
+<footer>
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/601137894592" target="_blank" class="footer-item">
+        <img src="img/call.png" alt="WhatsApp">
+        <span>011-37894592</span>
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a href="https://www.instagram.com/ainsyuo" target="_blank" class="footer-item">
+        <img src="img/instagram.png" alt="Instagram">
+        <span>@ainsyuo</span>
+    </a>
+
+    <!-- EMAIL -->
+    <a href="mailto:niksyuhada@icloud.com" class="footer-item">
+        <img src="img/email.png" alt="Email">
+        <span>niksyuhada@icloud.com</span>
+    </a>
+
+</footer>
+
+</body>
+</html>
